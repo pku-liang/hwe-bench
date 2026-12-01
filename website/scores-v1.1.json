@@ -108,6 +108,41 @@
       "costs": 1571.06,
       "tokens": { "input": 53224089, "cached": 3470394825, "output": 24684475 },
       "precision": 0.845
+    },
+    {
+      "name": "OriGent-RL",
+      "note": "3-run avg",
+      "agent": "OpenCode",
+      "vendor": "origent",
+      "group": "open-source",
+      "resolved": { "opentitan": 177.3333, "ibex": 27, "cva6": 30, "caliptra": 13.6667, "xiangshan": 38.6667, "rocketchip": 22.6667 },
+      "overall": 309.3333,
+      "costs": null,
+      "tokens": { "input": 9634348084, "cached": null, "output": 75839732 },
+      "precision": 0.878
+    },
+    {
+      "name": "OriGent-SFT",
+      "note": "3-run avg",
+      "agent": "OpenCode",
+      "vendor": "origent",
+      "group": "open-source",
+      "resolved": { "opentitan": 153.3333, "ibex": 24.6667, "cva6": 30, "caliptra": 14, "xiangshan": 35.6667, "rocketchip": 21 },
+      "overall": 278.6667,
+      "costs": null,
+      "tokens": { "input": 5009051229, "cached": null, "output": 34715116 },
+      "precision": 0.89
+    },
+    {
+      "name": "Qwen3.6-35B-A3B",
+      "agent": "OpenCode",
+      "vendor": "qwen",
+      "group": "open-source",
+      "resolved": { "opentitan": 97, "ibex": 14, "cva6": 24, "caliptra": 7, "xiangshan": 17, "rocketchip": 11 },
+      "overall": 170,
+      "costs": null,
+      "tokens": { "input": 583700630, "cached": null, "output": 8227117 },
+      "precision": 0.894
     }
   ]
 }

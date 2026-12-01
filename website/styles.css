@@ -237,7 +237,7 @@ section h2 {
 
 .chart-scale {
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr) 118px;
+  grid-template-columns: 250px minmax(0, 1fr) 134px;
   gap: 14px;
   margin-bottom: 6px;
 }
@@ -493,6 +493,7 @@ td.score-count { color: var(--ink); }
 
 td.cost-cell,
 td.precision-cell { font-family: var(--mono); font-size: 13.5px; color: var(--ink); }
+td.cost-cell.cost-na { color: var(--muted); }
 
 td.best { color: var(--accent-strong); }
 td.best .val {
@@ -537,7 +538,7 @@ tr.group-row td {
 
 .chart-row {
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr) 118px;
+  grid-template-columns: 250px minmax(0, 1fr) 134px;
   align-items: center;
   gap: 14px;
   min-height: 26px;
@@ -618,6 +619,7 @@ section#cost h2, section#tokens h2 { margin: 0; }
 .token-head .legend { margin: 0; }
 .swatch.tb-input { background: #505050; }
 .swatch.tb-cached { background: #b0b0b0; }
+.swatch.tb-unsplit { background: #828282; }
 
 .token-bars { position: relative; }
 .token-bars svg { display: block; overflow: visible; }

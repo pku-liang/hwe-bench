@@ -31,7 +31,7 @@
 
 <header class="site-header" id="top">
   <div class="wrap">
-    <a class="announce" href="v1.1.html"><span class="announce-tag">New</span>HWE-Bench v1.1: revised tests for 208 tasks and an updated leaderboard<span aria-hidden="true">→</span></a>
+    <a class="announce" href="https://henry-jessie.github.io/origent/" target="_blank" rel="noopener"><span class="announce-tag">New</span>OriGent: open-source 35B-A3B hardware agent reaches 74.2% (+33.4 pp) on HWE-Bench v1.1<span aria-hidden="true">→</span></a>
     <h1>HWE-Bench</h1>
     <p class="tagline">A benchmark for evaluating LLM agents on real-world hardware bug repair. 417 cases from six open-source RTL projects, each verified by simulation.</p>
     <nav class="links">
@@ -99,7 +99,7 @@
         </table>
       </div>
       <p class="hint">Click a column header to sort.</p>
-      <p class="precision-note">* Precision: the fraction of agent-modified files that appear in the ground-truth patch, averaged across patches.</p>
+      <p class="precision-note">* Precision: the fraction of agent-modified files that appear in the ground-truth patch, averaged across patches. Self-hosted open-weight runs report &mdash; for API cost.</p>
     </section>
   </div>
 
@@ -128,6 +128,7 @@
           <div class="legend scatter-legend">
             <span class="legend-item"><span class="swatch dot tb-input"></span>Uncached input</span>
             <span class="legend-item"><span class="swatch dot tb-cached"></span>Cached input</span>
+            <span class="legend-item"><span class="swatch dot tb-unsplit"></span>Total (cache n/a)</span>
           </div>
         </div>
         <div id="tokens-input" class="token-bars"></div>
